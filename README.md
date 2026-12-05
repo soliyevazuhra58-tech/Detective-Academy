@@ -27,3 +27,21 @@ Repository → Settings → Pages → Deploy from a branch → `main` → `/ (ro
 ## Eslatma
 
 O‘yin progressi hozircha foydalanuvchining brauzeridagi `localStorage` da saqlanadi. Keyingi versiyada yangi tergov ishlari, ko‘proq darajalar va bulutli profil qo‘shish mumkin.
+
+
+## Qo‘shimcha interaktiv imkoniyatlar
+
+- Ishlar arxivida qidiruv va holat bo‘yicha filtrlash.
+- Gumondorlar va hodisa joyi uchun fotosuratlar (Unsplash).
+- Dalillar bo‘yicha bosqichma-bosqich ishoralar.
+- Qurilmada avtomatik saqlanadigan tergov kundaligi.
+- Klaviatura yorliqlari: `/` — arxiv qidiruvi, `1–5` — tergov bo‘limlari, `Esc` — oynani yopish.
+- Lucide ikonkalari va mobil qurilmalarga mos qo‘shimcha dizayn.
+
+### Fayllar
+
+- `enhancements.css` — yangi responsive komponentlar va fotosuratlar dizayni.
+- `enhancements.js` — qidiruv, filtr, ishora, kundalik va klaviatura boshqaruvi.
+- `assets/academy-mark.svg` — loyiha belgisi.
+
+Fotosuratlar internet orqali Unsplash CDN’dan yuklanadi. Progress va kundalik brauzerning `localStorage` xotirasida saqlanadi.
